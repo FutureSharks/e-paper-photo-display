@@ -1,0 +1,30 @@
+photos/processed/PA280057.bin
+  s_554eef52ca7be8::t_e71fa1907ba3d2 1
+photos/processed/6516515321.bin
+  s_554eef52ca7be8::t_a447a31ed88cb9 1
+photos/processed/P3010862.bin
+  s_554eef52ca7be8::t_afb9b2768da970 1
+photos/processed/manifest.txt
+  s_554eef52ca7be8::t_30f173f9e7057d 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "43a1f62cb7a0544d6ee2b4a403f97af27d404f2e13912fbd3238ed16ab90e854",
+  "prompts": {},
+  "humans": {
+    "h_61c37ecb9a0034": {
+      "author": "Max Williams <futuresharks@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_554eef52ca7be8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "168497c9-3b6f-4a5a-bcfb-197090a30619",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Max Williams <futuresharks@gmail.com>"
+    }
+  }
+}
