@@ -1,0 +1,24 @@
+photos/processed/manifest.txt
+  s_554eef52ca7be8::t_30f173f9e7057d 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "28acc85f18f137410a0b3186b7001c91129d348d17672f0b906fa4f232b57013",
+  "prompts": {},
+  "humans": {
+    "h_61c37ecb9a0034": {
+      "author": "Max Williams <futuresharks@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_554eef52ca7be8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "168497c9-3b6f-4a5a-bcfb-197090a30619",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Max Williams <futuresharks@gmail.com>"
+    }
+  }
+}
