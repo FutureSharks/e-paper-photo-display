@@ -1,0 +1,32 @@
+photos/processed/manifest.txt
+  s_554eef52ca7be8::t_30f173f9e7057d 1
+  h_61c37ecb9a0034 2-6,8-11
+  h_61c37ecb9a0034 7
+photos/processed/roy-lichtenstein-sweet-dreams-baby-screen-print-available-for-sale-on-composition-gallery1729619089-82666.bin
+  h_61c37ecb9a0034 1
+photos/processed/Haeckel_Trochilidae_3x4.bin
+  h_61c37ecb9a0034 1
+photos/processed/Lange-MigrantMother02.bin
+  h_61c37ecb9a0034 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "72a20fbb5549d2a96193d5a2fd3d478f39a07073de60e98212033386d12a6b75",
+  "prompts": {},
+  "humans": {
+    "h_61c37ecb9a0034": {
+      "author": "Max Williams <futuresharks@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_554eef52ca7be8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "168497c9-3b6f-4a5a-bcfb-197090a30619",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Max Williams <futuresharks@gmail.com>"
+    }
+  }
+}
