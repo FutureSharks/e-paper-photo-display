@@ -1,0 +1,29 @@
+photos/processed/manifest.txt
+  h_61c37ecb9a0034 2-12
+  s_554eef52ca7be8::t_30f173f9e7057d 1
+photos/processed/Piet-Mondrian-composition.bin
+  h_61c37ecb9a0034 1
+photos/processed/Haeckel_Trochilidae_3x4.bin
+  h_61c37ecb9a0034 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "758fe9bb27c18b3bd4f42a42896ac9995b11ebc4dc1b93ef617e8bd3f8f3f375",
+  "prompts": {},
+  "humans": {
+    "h_61c37ecb9a0034": {
+      "author": "Max Williams <futuresharks@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_554eef52ca7be8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "168497c9-3b6f-4a5a-bcfb-197090a30619",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Max Williams <futuresharks@gmail.com>"
+    }
+  }
+}
